@@ -19,7 +19,7 @@ def get_connection():
 
 print("BEFORE MAIN")
 
-if name == "main":
+if __name__ == "__main__":
 
     print("MAIN EXECUTED")
 
