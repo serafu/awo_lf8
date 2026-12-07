@@ -1,4 +1,4 @@
-<@1164577232606462022> print("START")
+print("START")
 
 import mariadb
 
