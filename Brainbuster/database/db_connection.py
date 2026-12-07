@@ -3,7 +3,7 @@ import mariadb
 
 def get_connection():
     return mariadb.connect(
-        host="127.0.0.1",
+        host="192.168.137.102",
         port=3306,
         user="root",
         password="1234",
