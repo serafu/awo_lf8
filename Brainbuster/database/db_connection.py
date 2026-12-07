@@ -1,4 +1,4 @@
-print(test)
+print("test")
 import mariadb
 
 def get_connection():
