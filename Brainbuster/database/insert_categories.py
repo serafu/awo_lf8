@@ -3,16 +3,20 @@ from db_connection import get_connection
 conn = get_connection()
 cur = conn.cursor()
 
-category = [
+categories = [
     "Geography",
     "History",
     "Astronomy",
     "General Knowledge"
 ]
 
-for category in category:
+for category in categories:
+
     cur.execute(
-        "INSERT INTO Category (CategoryName) VALUES (?)",
+        """
+        INSERT INTO category (name)
+        VALUES (?)
+        """,
         (category,)
     )
 
