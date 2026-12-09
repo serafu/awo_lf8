@@ -5,10 +5,10 @@ cur = conn.cursor()
 
 questions = [
 
-    # Geography (category_id = 1)
+    # Geography (category_id = 7)
 
     (
-        1,
+        7,
         "Which continent is the largest?",
         "Africa",
         "Europe",
@@ -18,7 +18,7 @@ questions = [
     ),
 
     (
-        1,
+        7,
         "Which language is spoken in Brazil?",
         "Spanish",
         "Portuguese",
@@ -28,7 +28,7 @@ questions = [
     ),
 
     (
-        1,
+        7,
         "What is the capital of Germany?",
         "Munich",
         "Frankfurt",
@@ -38,7 +38,7 @@ questions = [
     ),
 
     (
-        1,
+        7,
         "What is the capital of France?",
         "Berlin",
         "Paris",
@@ -48,7 +48,7 @@ questions = [
     ),
 
     (
-        1,
+        7,
         "How many continents exist?",
         "5",
         "6",
@@ -57,10 +57,10 @@ questions = [
         "C"
     ),
 
-    # History (category_id = 2)
+    # History (category_id = 8)
 
     (
-        2,
+        8,
         "When was Goldman Sachs established?",
         "1869",
         "1895",
@@ -70,7 +70,7 @@ questions = [
     ),
 
     (
-        2,
+        8,
         "Who was the first President of the Weimar Republic?",
         "Paul von Hindenburg",
         "Friedrich Ebert",
@@ -80,7 +80,7 @@ questions = [
     ),
 
     (
-        2,
+        8,
         "Who invented the automobile?",
         "Henry Ford",
         "Karl Benz",
@@ -90,7 +90,7 @@ questions = [
     ),
 
     (
-        2,
+        8,
         "Did some Civil War ships use cotton for armor?",
         "Yes",
         "No",
@@ -99,10 +99,10 @@ questions = [
         "A"
     ),
 
-    # Astronomy (category_id = 3)
+    # Astronomy (category_id = 5)
 
     (
-        3,
+        5,
         "What planet is closest to the Sun?",
         "Venus",
         "Earth",
@@ -112,7 +112,7 @@ questions = [
     ),
 
     (
-        3,
+        5,
         "How many colors are in a rainbow?",
         "5",
         "6",
@@ -121,10 +121,10 @@ questions = [
         "C"
     ),
 
-    # General Knowledge (category_id = 4)
+    # General Knowledge (category_id = 6)
 
     (
-        4,
+        6,
         "What color is pure water?",
         "Blue",
         "Green",
@@ -134,7 +134,7 @@ questions = [
     ),
 
     (
-        4,
+        6,
         "What color is Sonic the Hedgehog?",
         "Red",
         "Green",
@@ -144,7 +144,7 @@ questions = [
     ),
 
     (
-        4,
+        6,
         "Which company created Xbox?",
         "Sony",
         "Nintendo",
@@ -154,7 +154,7 @@ questions = [
     ),
 
     (
-        4,
+        6,
         "Who is Mario's brother?",
         "Bowser",
         "Wario",
@@ -164,7 +164,7 @@ questions = [
     ),
 
     (
-        4,
+        6,
         "Who is the CEO of Tesla?",
         "Tim Cook",
         "Elon Musk",
@@ -174,7 +174,7 @@ questions = [
     ),
 
     (
-        4,
+        6,
         "What is one main function of the human heart?",
         "Producing oxygen",
         "Filtering food",
