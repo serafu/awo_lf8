@@ -11,7 +11,7 @@ def get_connection():
     return mariadb.connect(
         host="127.0.0.1",
         port=3306,
-        user="brainbuster",
+        user="root",
         password="1234",
         database="brainbuster"
     )
