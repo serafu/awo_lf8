@@ -1,6 +1,8 @@
 from database.db_connection import get_connection
+import random
 
-def get_questions(category_id):
+
+def get_random_question(category_id):
 
     conn = get_connection()
     cur = conn.cursor()
@@ -15,4 +17,7 @@ def get_questions(category_id):
 
     conn.close()
 
-    return questions
+    if not questions:
+        return None
+
+    return random.choice(questions)
