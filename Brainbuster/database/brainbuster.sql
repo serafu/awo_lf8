@@ -38,7 +38,12 @@ CREATE TABLE IF NOT EXISTS `player` (
   UNIQUE KEY `username` (`username`)
 ) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- Dumping data for table brainbuster.player: ~0 rows (approximately)
+-- Dumping data for table brainbuster.player: ~4 rows (approximately)
+INSERT INTO `player` (`player_id`, `username`, `password_hash`) VALUES
+	(5, 'Fab', 'temp'),
+	(6, 'Serafu', 'temp'),
+	(7, 'Bob', 'temp'),
+	(8, 'Vlad', 'temp');
 
 -- Dumping structure for table brainbuster.questions
 CREATE TABLE IF NOT EXISTS `questions` (
