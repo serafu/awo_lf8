@@ -7,8 +7,9 @@ def get_categories():
     cur = conn.cursor()
 
     cur.execute("""
-        SELECT *
+        SELECT category_id, name
         FROM category
+        ORDER BY category_id
     """)
 
     categories = cur.fetchall()
