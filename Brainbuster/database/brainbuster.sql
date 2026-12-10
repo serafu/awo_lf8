@@ -40,10 +40,10 @@ CREATE TABLE IF NOT EXISTS `player` (
 
 -- Dumping data for table brainbuster.player: ~4 rows (approximately)
 INSERT INTO `player` (`player_id`, `username`, `password_hash`) VALUES
-	(5, 'Fab', 'temp'),
-	(6, 'Serafu', 'temp'),
-	(7, 'Bob', 'temp'),
-	(8, 'Vlad', 'temp');
+	(1, 'Fab', 'temp'),
+	(2, 'Serafu', 'temp'),
+	(3, 'Bob', 'temp'),
+	(4, 'Vlad', 'temp');
 
 -- Dumping structure for table brainbuster.questions
 CREATE TABLE IF NOT EXISTS `questions` (
