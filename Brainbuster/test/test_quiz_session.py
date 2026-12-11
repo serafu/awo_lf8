@@ -1,14 +1,19 @@
 from logic.question_logic import get_questions
+from logic.category_logic import get_categories
 import random
 
-print("Choose a category:")
-print("1. Geography")
-print("2. History")
-print("3. Astronomy")
-print("4. General Knowledge")
+categories = get_categories()
 
-category_id = int(input("Enter category number: "))
+print()
+print("===== BRAINBUSTER =====")
+print()
 
+for category in categories:
+    print(f"{category[0]}. {category[1]}")
+
+print()
+
+category_id = int(input("Choose a category: "))
 questions = get_questions(category_id)
 
 random.shuffle(questions)
