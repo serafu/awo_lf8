@@ -2,7 +2,7 @@ from database.db_connection import get_connection
 import random
 
 
-def get_random_question(category_id):
+def get_questions(category_id):
 
     conn = get_connection()
     cur = conn.cursor()
@@ -16,6 +16,13 @@ def get_random_question(category_id):
     questions = cur.fetchall()
 
     conn.close()
+
+    return questions
+
+
+def get_random_question(category_id):
+
+    questions = get_questions(category_id)
 
     if not questions:
         return None
