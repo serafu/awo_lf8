@@ -9,11 +9,10 @@ def get_leaderboard():
     cur.execute("""
         SELECT
             p.username,
-            s.points,
-            s.played_at
+            s.points
         FROM scores s
         JOIN player p
-            ON s.player_id = p.player_id
+            ON p.player_id = s.player_id
         ORDER BY s.points DESC
     """)
 
