@@ -3,17 +3,25 @@ from logic.leaderboard_logic import get_leaderboard
 leaderboard = get_leaderboard()
 
 print()
-print("🏆 BRAINBUSTER LEADERBOARD 🏆")
+print("🏆" * 10)
+print(" BRAINBUSTER LEADERBOARD ")
+print("🏆" * 10)
 print()
 
-position = 1
+medals = ["🥇", "🥈", "🥉"]
 
-for row in leaderboard:
+for index, row in enumerate(leaderboard):
+
+    if index < 3:
+        medal = medals[index]
+    else:
+        medal = "🏅"
 
     print(
-        f"{position}. "
+        f"{medal} "
         f"{row[0]} - "
         f"{row[1]} points"
     )
 
-    position += 1
+print()
+print("🏆" * 10)
