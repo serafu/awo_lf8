@@ -14,9 +14,10 @@ def show_categories():
 
 def select_category(category_id):
 
-    question = get_random_question(category_id)
+    questions = get_questions(category_id)
 
-    print(question)
+    print("Category:", category_id)
+    print("Questions:", questions)
     
 def start_quiz():
     print("Quiz Started")
