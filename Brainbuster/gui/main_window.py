@@ -7,9 +7,9 @@ def show_categories():
     start_button.pack_forget()
 
     geo_button.pack(pady=10)
-    science_button.pack(pady=10)
+    astronomy_button.pack(pady=10)
     history_button.pack(pady=10)
-    sports_button.pack(pady=10)
+    general_knowledge_button.pack(pady=10)
 
 def start_quiz():
     print("Quiz Started")
@@ -42,7 +42,7 @@ geo_button = tk.Button(
     width=20
 )
 
-Astronomy_button = tk.Button(
+astronomy_button = tk.Button(
     root,
     text="Astronomy",
     width=20
@@ -54,7 +54,7 @@ history_button = tk.Button(
     width=20
 )
 
-General Knowledge_button = tk.Button(
+general_knowledge_button = tk.Button(
     root,
     text="General Knowledge",
     width=20
