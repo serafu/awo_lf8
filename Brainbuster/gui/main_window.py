@@ -46,25 +46,29 @@ start_button.pack()
 geo_button = tk.Button(
     root,
     text="Geography",
-    width=20
+    width=20,
+    command=lambda: select_category(5)
 )
 
 astronomy_button = tk.Button(
     root,
     text="Astronomy",
-    width=20
+    width=20,
+    command=lambda: select_category(7)
 )
 
 history_button = tk.Button(
     root,
     text="History",
-    width=20
+    width=20,
+    command=lambda: select_category(6)
 )
 
 general_knowledge_button = tk.Button(
     root,
     text="General Knowledge",
-    width=20
+    width=20,
+    command=lambda: select_category(8)
 )
 
 root.mainloop()
