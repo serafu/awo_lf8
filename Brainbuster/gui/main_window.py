@@ -1,5 +1,16 @@
 import tkinter as tk
 
+def show_categories():
+
+    title.config(text="Select Category")
+
+    start_button.pack_forget()
+
+    geo_button.pack(pady=10)
+    science_button.pack(pady=10)
+    history_button.pack(pady=10)
+    sports_button.pack(pady=10)
+
 def start_quiz():
     print("Quiz Started")
 
@@ -20,9 +31,33 @@ start_button = tk.Button(
     text="Start Quiz",
     font=("Arial", 16),
     width=15,
-    command=start_quiz
+    command=show_categories
 )
 
 start_button.pack()
+
+geo_button = tk.Button(
+    root,
+    text="Geography",
+    width=20
+)
+
+science_button = tk.Button(
+    root,
+    text="Science",
+    width=20
+)
+
+history_button = tk.Button(
+    root,
+    text="History",
+    width=20
+)
+
+sports_button = tk.Button(
+    root,
+    text="Sports",
+    width=20
+)
 
 root.mainloop()
