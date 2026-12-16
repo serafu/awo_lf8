@@ -75,28 +75,28 @@ geo_button = tk.Button(
     root,
     text="Geography",
     width=20,
-    command=lambda: select_category(5)
+    command=lambda: select_category(1)
 )
 
 astronomy_button = tk.Button(
     root,
     text="Astronomy",
     width=20,
-    command=lambda: select_category(7)
+    command=lambda: select_category(3)
 )
 
 history_button = tk.Button(
     root,
     text="History",
     width=20,
-    command=lambda: select_category(6)
+    command=lambda: select_category(2)
 )
 
 general_knowledge_button = tk.Button(
     root,
     text="General Knowledge",
     width=20,
-    command=lambda: select_category(8)
+    command=lambda: select_category(4)
 )
 
 
