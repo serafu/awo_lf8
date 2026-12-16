@@ -3,6 +3,9 @@ from logic.question_logic import get_random_question
 
 current_question = None
 
+score = 0
+questions_answered = 0
+max_questions = 5
 
 def show_categories():
 
@@ -18,6 +21,9 @@ def show_categories():
 
 def check_answer(choice):
 
+    global score
+    global questions_answered
+
     if current_question is None:
         return
 
@@ -25,18 +31,55 @@ def check_answer(choice):
 
     if choice == correct_answer:
 
+        score += 1
+
         title.config(text="✅ Correct!")
 
     else:
 
         title.config(
-            text=f"❌ Wrong! Correct answer was {correct_answer}"
+            text=f"❌ Wrong! Correct answer: {correct_answer}"
         )
 
+    questions_answered += 1
+
+    score_label.config(
+        text=f"Score: {score} | Question: {questions_answered}/5"
+    )
+
+    if questions_answered >= max_questions:
+
+        show_results()
+
+    else:
+
+        load_question()
+
+def load_question():
+
+    global current_question
+
+    question = get_random_question(current_category)
+
+    current_question = question
+
+    if question is None:
+        return
+
+    title.config(text="BrainBuster")
+
+    question_label.config(text=question[2])
+
+    answer_a.config(text=question[3])
+    answer_b.config(text=question[4])
+    answer_c.config(text=question[5])
+    answer_d.config(text=question[6])
 
 def select_category(category_id):
 
     global current_question
+    global current_category
+    current_category = category_id
 
     question = get_random_question(category_id)
 
@@ -69,7 +112,31 @@ def select_category(category_id):
     answer_c.pack(pady=5)
     answer_d.pack(pady=5)
 
+def show_results():
 
+    question_label.pack_forget()
+
+    answer_a.pack_forget()
+    answer_b.pack_forget()
+    answer_c.pack_forget()
+    answer_d.pack_forget()
+
+    medal = "🥉 Bronze"
+
+    if score >= 3:
+        medal = "🥈 Silver"
+
+    if score == 5:
+        medal = "🥇 Gold"
+
+    title.config(text="Quiz Complete!")
+
+    question_label.config(
+        text=f"Final Score: {score}/5\n\n{medal}"
+    )
+
+    question_label.pack(pady=50)
+    
 root = tk.Tk()
 root.title("BrainBuster")
 root.geometry("800x600")
@@ -83,6 +150,13 @@ title = tk.Label(
 
 title.pack(pady=50)
 
+score_label = tk.Label(
+    root,
+    text="Score: 0 | Question: 0/5",
+    font=("Arial", 12)
+)
+
+score_label.pack()
 
 start_button = tk.Button(
     root,
