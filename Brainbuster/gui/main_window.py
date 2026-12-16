@@ -16,7 +16,16 @@ def select_category(category_id):
 
     question = get_random_question(category_id)
 
-    print(question)
+    title.config(text="BrainBuster")
+
+    geo_button.pack_forget()
+    astronomy_button.pack_forget()
+    history_button.pack_forget()
+    general_knowledge_button.pack_forget()
+
+    question_label.config(text=question[2])
+
+    question_label.pack(pady=40)
     
 def start_quiz():
     print("Quiz Started")
@@ -69,6 +78,13 @@ general_knowledge_button = tk.Button(
     text="General Knowledge",
     width=20,
     command=lambda: select_category(4)
+)
+
+question_label = tk.Label(
+    root,
+    text="",
+    font=("Arial", 16),
+    wraplength=700
 )
 
 root.mainloop()
