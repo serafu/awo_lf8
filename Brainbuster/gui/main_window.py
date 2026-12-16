@@ -1,5 +1,6 @@
 import tkinter as tk
 
+from logic.question_logic import get_random_question
 def show_categories():
 
     title.config(text="Select Category")
