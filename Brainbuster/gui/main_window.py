@@ -1,6 +1,8 @@
 import tkinter as tk
 from logic.question_logic import get_random_question
 
+current_question = None
+
 
 def show_categories():
 
@@ -14,7 +16,27 @@ def show_categories():
     general_knowledge_button.pack(pady=10)
 
 
+def check_answer(choice):
+
+    if current_question is None:
+        return
+
+    correct_answer = current_question[7]
+
+    if choice == correct_answer:
+
+        title.config(text="✅ Correct!")
+
+    else:
+
+        title.config(
+            text=f"❌ Wrong! Correct answer was {correct_answer}"
+        )
+
+
 def select_category(category_id):
+
+    global current_question
 
     question = get_random_question(category_id)
 
@@ -23,6 +45,8 @@ def select_category(category_id):
 
     if question is None:
         return
+
+    current_question = question
 
     title.config(text="BrainBuster")
 
@@ -108,10 +132,29 @@ question_label = tk.Label(
 )
 
 
-answer_a = tk.Button(root, width=30)
-answer_b = tk.Button(root, width=30)
-answer_c = tk.Button(root, width=30)
-answer_d = tk.Button(root, width=30)
+answer_a = tk.Button(
+    root,
+    width=30,
+    command=lambda: check_answer("A")
+)
+
+answer_b = tk.Button(
+    root,
+    width=30,
+    command=lambda: check_answer("B")
+)
+
+answer_c = tk.Button(
+    root,
+    width=30,
+    command=lambda: check_answer("C")
+)
+
+answer_d = tk.Button(
+    root,
+    width=30,
+    command=lambda: check_answer("D")
+)
 
 
 root.mainloop()
