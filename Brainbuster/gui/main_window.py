@@ -1,6 +1,6 @@
 import tkinter as tk
 
-from logic.question_logic import get_random_question
+from logic.question_logic import get_random_question, get_questions
 def show_categories():
 
     title.config(text="Select Category")
@@ -14,10 +14,9 @@ def show_categories():
 
 def select_category(category_id):
 
-    questions = get_questions(category_id)
+    question = get_random_question(category_id)
 
-    print("Category:", category_id)
-    print("Questions:", questions)
+    print(question)
     
 def start_quiz():
     print("Quiz Started")
