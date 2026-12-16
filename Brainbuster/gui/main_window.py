@@ -12,6 +12,12 @@ def show_categories():
     history_button.pack(pady=10)
     general_knowledge_button.pack(pady=10)
 
+def select_category(category_id):
+
+    question = get_random_question(category_id)
+
+    print(question)
+    
 def start_quiz():
     print("Quiz Started")
 
