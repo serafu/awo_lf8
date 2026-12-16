@@ -42,9 +42,9 @@ geo_button = tk.Button(
     width=20
 )
 
-science_button = tk.Button(
+Astronomy_button = tk.Button(
     root,
-    text="Science",
+    text="Astronomy",
     width=20
 )
 
@@ -54,9 +54,9 @@ history_button = tk.Button(
     width=20
 )
 
-sports_button = tk.Button(
+General Knowledge_button = tk.Button(
     root,
-    text="Sports",
+    text="General Knowledge",
     width=20
 )
 
